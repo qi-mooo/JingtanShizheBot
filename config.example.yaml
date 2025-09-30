@@ -1,0 +1,18 @@
+# Telegram Bot 配置
+telegram:
+  bot_token: "YOUR_BOT_TOKEN_HERE"  # 从 @BotFather 获取
+
+# Gemini AI 配置
+gemini:
+  api_key: "YOUR_GEMINI_API_KEY_HERE"  # 从 Google AI Studio 获取
+  model: "gemini-1.5-flash"             # 可选: gemini-1.5-flash, gemini-1.5-pro
+
+# 机器人设置
+settings:
+  min_messages_threshold: 5  # 新用户消息数阈值（少于此数视为新用户）
+  max_warnings: 3            # 最大警告次数（超过则踢出群组）
+  enable_ai_check: true      # 是否启用 AI 检测生僻字和故意错字
+
+# 数据库设置（可选，默认使用 data/bot.db）
+# database:
+#   path: "data/bot.db"
